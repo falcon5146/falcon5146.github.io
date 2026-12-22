@@ -1,0 +1,1052 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日大赛止寸挑战_止寸挑战规则与玩法_止寸挑战赛事资讯</title>
+<meta name="description" content="每日大赛止寸挑战是面向全网的耐力控制赛事实时平台，提供止寸挑战规则、每日赛程、选手积分榜、玩法解析与赛事资讯。">
+<meta name="keywords" content="每日大赛止寸挑战,止寸挑战,止寸挑战规则,止寸挑战玩法,止寸挑战赛事">
+<meta name="theme-color" content="#1b3a5c">
+<link rel="canonical" href="https://www.zhicun-daily.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "每日大赛止寸挑战",
+  "url": "https://www.zhicun-daily.example/",
+  "description": "每日大赛止寸挑战官方站点，发布止寸挑战规则、每日赛程、积分榜与赛事资讯。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.zhicun-daily.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "每日大赛止寸挑战组委会",
+  "url": "https://www.zhicun-daily.example/",
+  "logo": "https://www.zhicun-daily.example/logo.png",
+  "email": "hello@zhicun-daily.example",
+  "sameAs": ["https://www.zhicun-daily.example/"]
+}
+</script>
+<style>
+:root{
+  --brand:#1b3a5c;
+  --brand-2:#2f6f9f;
+  --accent:#e8772e;
+  --accent-soft:#ffd9bd;
+  --ink:#17232e;
+  --ink-2:#3d4d5c;
+  --line:#dce4ec;
+  --bg:#f4f8fc;
+  --card:#ffffff;
+  --ok:#1f9b6c;
+  --warn:#b4561a;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(27,58,92,.08);
+  --shadow-lg:0 14px 40px rgba(27,58,92,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--accent-soft);color:var(--brand)}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.12rem;color:var(--brand);letter-spacing:.3px;
+  text-decoration:none;white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+}
+.logo small{display:block;font-size:.62rem;font-weight:500;color:var(--ink-2);letter-spacing:2px}
+.nav-toggle{
+  margin-left:auto;display:none;align-items:center;gap:.4rem;
+  background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-2)}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;flex-wrap:wrap;gap:.2rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.45rem .78rem;border-radius:9px;
+  color:var(--ink-2);font-size:.94rem;font-weight:500;transition:.2s;
+}
+.main-nav a:hover{background:#eef4fa;color:var(--brand);text-decoration:none}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.header-search{display:flex;align-items:center;gap:.4rem}
+.header-search input{
+  width:11rem;padding:.45rem .7rem;border:1px solid var(--line);
+  border-radius:9px;font-size:.9rem;background:#fff;color:var(--ink);
+  transition:.2s;max-width:100%;
+}
+.header-search input:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,111,159,.16);outline:none}
+.header-search button{
+  border:0;border-radius:9px;padding:.45rem .85rem;cursor:pointer;
+  background:var(--accent);color:#fff;font-size:.9rem;font-weight:600;transition:.2s;
+}
+.header-search button:hover{background:#d2671f}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(120deg,#122b45 0%,#1b3a5c 45%,#2f6f9f 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(232,119,46,.34),transparent 42%),
+    radial-gradient(circle at 10% 88%,rgba(120,199,255,.22),transparent 46%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.08fr .92fr;gap:2.2rem;
+  align-items:center;padding:3.4rem 0 3.6rem;
+}
+.eyebrow{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  color:#ffe6d3;font-size:.78rem;letter-spacing:1px;padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.6rem);line-height:1.32;margin:.2rem 0 1rem;font-weight:800}
+.hero h1 em{font-style:normal;color:var(--accent-soft)}
+.hero p{color:rgba(255,255,255,.86);font-size:1.02rem;margin:0 0 1.4rem;max-width:36rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:11px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;background:var(--accent);color:#fff;
+}
+.btn:hover{background:#d2671f;transform:translateY(-2px);text-decoration:none;box-shadow:0 10px 22px rgba(232,119,46,.32)}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.5);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);box-shadow:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;list-style:none;margin:0;padding:0}
+.hero-stats li{border-left:3px solid var(--accent);padding-left:.75rem}
+.hero-stats strong{display:block;font-size:1.42rem;line-height:1.2}
+.hero-stats span{font-size:.82rem;color:rgba(255,255,255,.75)}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg);
+  border:1px solid rgba(255,255,255,.25);background:#0f2438;
+}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{
+  padding:.6rem .9rem;font-size:.82rem;color:rgba(255,255,255,.8);
+  background:rgba(8,22,36,.72);
+}
+
+/* ---------- sections ---------- */
+section{padding:3.2rem 0}
+.sec-head{max-width:46rem;margin-bottom:1.9rem}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .6rem;color:var(--brand);
+  letter-spacing:.2px;display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+}
+.sec-head h2::before{
+  content:"";width:6px;height:1.15em;border-radius:3px;
+  background:linear-gradient(180deg,var(--accent),var(--brand-2));flex:0 0 auto;
+}
+.sec-head p{margin:0;color:var(--ink-2);font-size:.97rem}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* ---------- card grid ---------- */
+.grid{display:grid;gap:1.25rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#c3d7e8}
+.card h3{margin:.1rem 0 .55rem;font-size:1.06rem;color:var(--brand)}
+.card p{margin:0 0 .9rem;font-size:.94rem;color:var(--ink-2)}
+.tag{
+  display:inline-block;font-size:.74rem;padding:.16rem .6rem;border-radius:999px;
+  background:#eaf2fa;color:var(--brand-2);font-weight:600;letter-spacing:.3px;
+}
+.tag.orange{background:#fdeee2;color:var(--warn)}
+.tag.green{background:#e6f7f0;color:var(--ok)}
+
+/* ---------- rules timeline ---------- */
+.timeline{position:relative;margin:0;padding:0 0 0 1.6rem;list-style:none}
+.timeline::before{content:"";position:absolute;left:.36rem;top:.5rem;bottom:.5rem;width:2px;background:linear-gradient(180deg,var(--brand-2),var(--accent))}
+.timeline li{position:relative;margin-bottom:1.5rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.6rem;top:.45rem;width:.78rem;height:.78rem;
+  border-radius:50%;background:#fff;border:3px solid var(--brand-2);box-shadow:0 0 0 3px #eaf2fa;
+}
+.timeline h3{margin:0 0 .3rem;font-size:1.04rem;color:var(--brand)}
+.timeline p{margin:0;font-size:.94rem;color:var(--ink-2)}
+
+/* ---------- featured ---------- */
+.feature{
+  display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;
+}
+.feature img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;aspect-ratio:16/10;object-fit:cover}
+.feature h3{color:var(--brand);font-size:1.2rem;margin:.2rem 0 .6rem}
+.feature p{color:var(--ink-2);font-size:.96rem}
+.quote{
+  border-left:4px solid var(--accent);background:#fdf6f0;padding:.9rem 1.1rem;border-radius:0 10px 10px 0;
+  font-size:.93rem;color:#6b4a32;margin:1rem 0 0;
+}
+
+/* ---------- filter / search ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.8rem;box-shadow:var(--shadow);
+}
+.filter-bar input{
+  flex:1 1 14rem;min-width:0;padding:.58rem .85rem;border:1px solid var(--line);
+  border-radius:9px;font-size:.94rem;color:var(--ink);
+}
+.filter-bar input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,111,159,.15)}
+.chip{
+  border:1px solid var(--line);background:#f7fafd;color:var(--ink-2);
+  border-radius:999px;padding:.4rem .95rem;font-size:.88rem;cursor:pointer;transition:.2s;font-weight:500;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.86rem;color:var(--ink-2);margin:0 0 1rem}
+.empty-note{
+  display:none;padding:1.4rem;text-align:center;background:#fff;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--ink-2);font-size:.94rem;
+}
+.empty-note.show{display:block}
+
+/* ---------- ranking table ---------- */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff;box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.93rem}
+th,td{padding:.78rem .95rem;text-align:left;border-bottom:1px solid var(--line)}
+thead th{background:#eef4fa;color:var(--brand);font-weight:700;white-space:nowrap}
+tbody tr{transition:background .18s}
+tbody tr:hover{background:#f7fbfe}
+td.num{font-variant-numeric:tabular-nums;font-weight:600;color:var(--brand-2)}
+.medal{
+  display:inline-grid;place-items:center;width:1.7rem;height:1.7rem;border-radius:50%;
+  font-size:.8rem;font-weight:800;color:#fff;background:var(--brand-2);
+}
+.medal.g1{background:#d99a1e}
+.medal.g2{background:#8fa2b3}
+.medal.g3{background:#b3793f}
+.score-bar{height:6px;border-radius:4px;background:#e6eef6;overflow:hidden;margin-top:.3rem}
+.score-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--brand-2),var(--accent));border-radius:4px}
+
+/* ---------- faq ---------- */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.85rem;
+  overflow:hidden;transition:border-color .2s,box-shadow .2s;
+}
+.faq-item[open]{border-color:#c3d7e8;box-shadow:var(--shadow)}
+.faq-item summary{
+  cursor:pointer;padding:1rem 1.15rem;font-weight:600;color:var(--brand);
+  font-size:.99rem;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{
+  content:"+";font-size:1.25rem;color:var(--accent);font-weight:700;transition:transform .22s;flex:0 0 auto;
+}
+.faq-item[open] summary::after{transform:rotate(45deg)}
+.faq-body{padding:0 1.15rem 1.1rem;font-size:.94rem;color:var(--ink-2)}
+.faq-body p{margin:.35rem 0}
+
+/* ---------- engagement block ---------- */
+.engage{
+  display:flex;flex-wrap:wrap;gap:.65rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;box-shadow:var(--shadow);
+}
+.act{
+  display:inline-flex;align-items:center;gap:.45rem;border:1px solid var(--line);background:#f7fafd;
+  color:var(--ink-2);border-radius:10px;padding:.5rem .9rem;font-size:.9rem;cursor:pointer;
+  font-weight:600;transition:.2s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);transform:translateY(-1px)}
+.act.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.act.on:hover{background:#d2671f;color:#fff}
+.act[aria-pressed="true"]{background:#e6f7f0;border-color:#9fdcc2;color:var(--ok)}
+
+/* ---------- toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#122b45;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.28s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- back to top ---------- */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.28s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+/* ---------- footer ---------- */
+.site-footer{background:#122b45;color:rgba(255,255,255,.78);padding:2.6rem 0 1.4rem;font-size:.92rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:1.8rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.42rem}
+.site-footer a{color:rgba(255,255,255,.78)}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.16);padding-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.85rem;color:rgba(255,255,255,.6)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem;padding:2.6rem 0 2.8rem}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .feature{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    order:4;width:100%;margin-left:0;max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:26rem}
+  .main-nav ul{flex-direction:column;gap:.15rem;padding-bottom:.6rem}
+  .main-nav a{padding:.6rem .8rem}
+  .header-search{order:3;margin-left:auto}
+  .header-search input{width:8.5rem}
+  .logo{margin-right:0}
+  .g3,.g2,.g4{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+  section{padding:2.4rem 0}
+  .hero-stats{gap:1.1rem}
+  .hero-stats strong{font-size:1.2rem}
+}
+@media (max-width:420px){
+  .header-search input{width:6.4rem}
+  .hero-actions{flex-direction:column;align-items:stretch}
+  .btn{justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="每日大赛止寸挑战 首页">
+      <span class="logo-mark" aria-hidden="true">止寸</span>
+      <span>每日大赛止寸挑战<small>DAILY · CONTROL CUP</small></span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" aria-current="true">赛事概况</a></li>
+        <li><a href="#rules">止寸挑战规则</a></li>
+        <li><a href="#events">每日赛程</a></li>
+        <li><a href="#ranking">积分榜</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#news">赛事资讯</a></li>
+      </ul>
+    </nav>
+
+    <form class="header-search" role="search" id="searchForm">
+      <label for="siteSearch" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索止寸挑战资讯</label>
+      <input type="search" id="siteSearch" placeholder="搜索止寸挑战资讯" autocomplete="off">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">第 26 赛季 · 每日开赛 · 全网公开</span>
+        <h1 id="heroTitle">每日大赛<em>止寸挑战</em>，用稳定的节奏赢得每一分控制力</h1>
+        <p>每日大赛止寸挑战是一场以耐力控制为核心的公开赛事：规则透明、赛程固定、积分可查。选手在限定时间内完成止寸操作，评委按稳定性、精准度与临场节奏综合评分，每日榜单实时更新。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#rules">查看止寸挑战规则</a>
+          <a class="btn btn-ghost" href="#events">今日止寸挑战赛程</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>365</strong><span>全年每日开赛天数</span></li>
+          <li><strong>4,860</strong><span>在册止寸挑战选手</span></li>
+          <li><strong>18</strong><span>止寸挑战分站赛区</span></li>
+          <li><strong>9.7</strong><span>赛事公开评分</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=900&q=70" alt="每日大赛止寸挑战赛场上选手专注完成止寸操作的瞬间" width="900" height="675" loading="eager">
+        <figcaption>止寸挑战现场：选手在倒计时进入最后 30 秒时保持节奏稳定。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ INTRO ============ -->
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="introTitle">什么是每日大赛止寸挑战</h2>
+        <p>每日大赛止寸挑战（Daily Control Cup）是一套围绕“止寸”动作建立的日赛体系。所谓止寸，指在连续推进的过程中，于指定节点准确停住并维持稳定，不提前、不过冲。它既考验手上的分寸感，也考验心态与呼吸节奏，因此被许多选手称为“控制力试金石”。</p>
+      </div>
+
+      <div class="grid g3">
+        <article class="card">
+          <span class="tag">赛事定位</span>
+          <h3>日赛制，人人可参与</h3>
+          <p>止寸挑战每天设一场正赛与若干场加时赛，报名不设门槛。新手可以先参加“入门局”，在低压环境里熟悉止寸挑战规则，再逐步进入积分赛区。</p>
+        </article>
+        <article class="card">
+          <span class="tag orange">评分体系</span>
+          <h3>三维评分，公开可复核</h3>
+          <p>止寸挑战采用稳定性、精准度、节奏控制三个维度打分，单项满分 10 分。赛后 30 分钟内公布明细，任何选手都可以申请复核，复核结论同步公开。</p>
+        </article>
+        <article class="card">
+          <span class="tag green">社区氛围</span>
+          <h3>重交流，轻对抗</h3>
+          <p>每日大赛止寸挑战鼓励选手在赛后复盘区分享当天的止寸心得，包括起手节奏、换气时机与失误原因。社区每周评选优秀复盘，并给予额外积分奖励。</p>
+        </article>
+      </div>
+
+      <div class="feature" style="margin-top:2.2rem">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1519750157634-b6d493a0f77c?auto=format&fit=crop&w=900&q=70" alt="止寸挑战评委团在计时台前记录选手的止寸表现" width="900" height="563" loading="lazy">
+        </figure>
+        <div>
+          <span class="tag">评委团说法</span>
+          <h3>止寸挑战真正的对手，是昨天的自己</h3>
+          <p>止寸挑战的难点不在于动作本身，而在于重复。一天做好一次并不难，连续三十天在同样的压力下保持同样的分寸，才是这项赛事真正想筛选出来的能力。每日大赛止寸挑战的积分榜因此不按单场最高分发榜，而是按“稳定出场 + 有效成绩”累计计算。</p>
+          <p>评委团在赛季中期会发布一份《止寸偏差观察报告》，统计全赛区的提前量与过冲量分布，帮助选手找到自己最容易失守的时段。报告数据全部来自公开记录，选手可以据此调整训练。</p>
+          <p class="quote">“看得见的分数只是结果，看不见的节奏才是能力。止寸挑战把这件事变成了一件每天都能练、每天都能比的事。”</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RULES ============ -->
+  <section id="rules" class="alt-bg" aria-labelledby="rulesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="rulesTitle">止寸挑战规则详解</h2>
+        <p>止寸挑战规则每年微调一次，核心条款保持稳定。以下为第 26 赛季现行的主要条款，选手在报名前应当完整阅读，避免因细节失误影响成绩。</p>
+      </div>
+
+      <div class="grid g2">
+        <div>
+          <ol class="timeline">
+            <li>
+              <h3>一、报名与分组</h3>
+              <p>每日大赛止寸挑战于开赛前 24 小时开放报名，报名成功后系统按近五场平均分自动分入 A、B、C 三个赛区。C 区为入门赛区，不设淘汰。</p>
+            </li>
+            <li>
+              <h3>二、比赛时长与轮次</h3>
+              <p>正赛共三轮，每轮 90 秒，轮间休息 5 分钟。加时赛为单轮 60 秒，仅用于同分情况下的名次判定，不计入赛季积分。</p>
+            </li>
+            <li>
+              <h3>三、止寸动作判定</h3>
+              <p>选手须在系统给出的目标节点前完成止寸动作并保持 3 秒稳定。提前触发记为“提前”，越过目标记为“过冲”，两者均按偏差量扣分。</p>
+            </li>
+            <li>
+              <h3>四、有效成绩与弃权</h3>
+              <p>三轮中取得两轮有效成绩即视为完成本场。因设备故障导致的中断不计入弃权，选手可在赛后 2 小时内提交补录申请，由技术组复核。</p>
+            </li>
+            <li>
+              <h3>五、积分与晋级</h3>
+              <p>每场按名次折算赛季积分，连续参赛可获得出场加成。月度积分前 20 名进入季中挑战赛，年度积分决定总决赛席位。</p>
+            </li>
+            <li>
+              <h3>六、申诉与复核</h3>
+              <p>选手对评分有异议，可在成绩公布后 24 小时内提出申诉，每次申诉对应一次独立复核。复核结果为最终结论，并在赛事公告栏同步公示。</p>
+            </li>
+          </ol>
+        </div>
+
+        <div class="grid" style="gap:1.25rem;align-content:start">
+          <article class="card">
+            <span class="tag orange">新手提示</span>
+            <h3>第一次参加止寸挑战？</h3>
+            <p>建议先从 C 区入门局开始，用两场熟悉赛制与节奏。比赛过程中不要频繁调整站位，止寸挑战更看重动作的一致性，而不是某一次的极限表现。</p>
+          </article>
+          <article class="card">
+            <span class="tag">设备要求</span>
+            <h3>三件基础装备</h3>
+            <p>计时器、稳定台面与清晰的视角。止寸挑战的评分录像须完整呈现动作全貌，遮挡过多会被判定为“无法复核”，从而影响该轮成绩的有效性。</p>
+          </article>
+          <article class="card">
+            <span class="tag green">公平原则</span>
+            <h3>成绩公示与反作弊</h3>
+            <p>所有止寸挑战成绩在赛后统一公示，选手可互相核对。系统会交叉比对录像时长与操作日志，发现异常将启动独立调查并公布处理结果。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EVENTS / FILTER ============ -->
+  <section id="events" aria-labelledby="eventsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="eventsTitle">每日止寸挑战赛程与赛事卡片</h2>
+        <p>以下为近期止寸挑战赛事安排，可按赛区筛选或直接搜索。点击卡片右上角收藏，可在赛后快速回到详情页查看评分明细。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label for="eventSearch" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">筛选赛事</label>
+        <input type="search" id="eventSearch" placeholder="输入赛区、场次或关键词筛选，如：华东、加时赛">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="a" aria-pressed="false">A 赛区</button>
+        <button class="chip" type="button" data-filter="b" aria-pressed="false">B 赛区</button>
+        <button class="chip" type="button" data-filter="c" aria-pressed="false">C 入门区</button>
+        <button class="chip" type="button" data-filter="extra" aria-pressed="false">加时赛</button>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">共 8 场赛事</p>
+
+      <div class="grid g3" id="eventGrid">
+        <article class="card" data-cat="a" data-index="0">
+          <span class="tag orange">A 赛区 · 正赛</span>
+          <h3>12 月 3 日 A 区止寸挑战正赛</h3>
+          <p>第 26 赛季进入冲刺阶段，本场为年度积分关键战。三轮 90 秒，同分进入加时赛。华东、华南赛区同步开打。</p>
+          <div class="engage" style="box-shadow:none;padding:.6rem .7rem;gap:.45rem">
+            <button class="act like" data-like="0" aria-pressed="false">👍 点赞 <span class="like-count">128</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="b" data-index="1">
+          <span class="tag">B 赛区 · 正赛</span>
+          <h3>12 月 4 日 B 区止寸挑战夜场</h3>
+          <p>夜场节奏偏快，选手需在较短时间内完成三轮止寸。适合已经熟悉规则的选手冲击个人赛季最佳。</p>
+          <div class="engage" style="box-shadow:none;padding:.6rem .7rem;gap:.45rem">
+            <button class="act like" data-like="1" aria-pressed="false">👍 点赞 <span class="like-count">96</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="c" data-index="2">
+          <span class="tag green">C 入门区</span>
+          <h3>12 月 5 日 止寸挑战新手体验场</h3>
+          <p>专为首次参赛选手设置，全程有引导员讲解止寸挑战规则，赛后提供一对一复盘建议，不设淘汰。</p>
+          <div class="engage" style="box-shadow:none;padding:.6rem .7rem;gap:.45rem">
+            <button class="act like" data-like="2" aria-pressed="false">👍 点赞 <span class="like-count">74</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="extra" data-index="3">
+          <span class="tag orange">加时赛</span>
+          <h3>12 月 5 日 止寸挑战同分加时对决</h3>
+          <p>单轮 60 秒，用于判定正赛同分名次。加时赛不计入赛季积分，但胜者获得的排名奖励会同步记录。</p>
+          <div class="engage" style="box-shadow:none;padding:.6rem .7rem;gap:.45rem">
+            <button class="act like" data-like="3" aria-pressed="false">👍 点赞 <span class="like-count">61</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="a" data-index="4">
+          <span class="tag orange">A 赛区 · 正赛</span>
+          <h3>12 月 6 日 A 区止寸挑战周末场</h3>
+          <p>周末场参与人数较多，建议提前一天报名并测试设备。本场将直播评分全过程，便于赛后复核。</p>
+          <div class="engage" style="box-shadow:none;padding:.6rem .7rem;gap:.45rem">
+            <button class="act like" data-like="4" aria-pressed="false">👍 点赞 <span class="like-count">143</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="b" data-index="5">
+          <span class="tag">B 赛区 · 正赛</span>
+          <h3>12 月 7 日 B 区止寸挑战常规场</h3>
+          <p>常规赛程，适合稳定刷取赛季积分。评委将重点观察选手在三轮之间的节奏调整能力。</p>
+          <div class="engage" style="box-shadow:none;padding:.6rem .7rem;gap:.45rem">
+            <button class="act like" data-like="5" aria-pressed="false">👍 点赞 <span class="like-count">88</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="b" data-index="6">
+          <span class="tag green">进阶训练</span>
+          <h3>12 月 8 日 止寸挑战节奏训练营</h3>
+          <p>非正赛，围绕换气与起手节奏做专项训练。训练营成绩不计积分，但会生成个人偏差报告。</p>
+          <div class="engage" style="box-shadow:none;padding:.6rem .7rem;gap:.45rem">
+            <button class="act like" data-like="6" aria-pressed="false">👍 点赞 <span class="like-count">52</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="extra" data-index="7">
+          <span class="tag orange">加时赛</span>
+          <h3>12 月 9 日 止寸挑战年度席位加时</h3>
+          <p>年度总决赛席位争夺的附加轮次，仅在年度积分出现并列时启用，规则与正赛加时赛一致。</p>
+          <div class="engage" style="box-shadow:none;padding:.6rem .7rem;gap:.45rem">
+            <button class="act like" data-like="7" aria-pressed="false">👍 点赞 <span class="like-count">47</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有匹配的止寸挑战赛事，请尝试更换关键词或点击“全部”查看完整赛程。</p>
+    </div>
+  </section>
+
+  <!-- ============ RANKING ============ -->
+  <section id="ranking" class="alt-bg" aria-labelledby="rankTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="rankTitle">止寸挑战赛季积分榜</h2>
+        <p>积分按有效出场次数与场均得分综合折算，连续 30 天参赛可获得稳定加成。榜单每日 23:00 更新，数据仅反映当前赛季有效成绩。</p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">每日大赛止寸挑战第 26 赛季积分榜前八名</caption>
+          <thead>
+            <tr>
+              <th scope="col">排名</th>
+              <th scope="col">选手</th>
+              <th scope="col">赛区</th>
+              <th scope="col">有效出场</th>
+              <th scope="col">场均得分</th>
+              <th scope="col">赛季积分</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="medal g1">1</span></td>
+              <td>沈知远</td>
+              <td>华东 A 区</td>
+              <td class="num">182</td>
+              <td>9.62</td>
+              <td class="num">1,712<div class="score-bar"><i style="width:98%"></i></div></td>
+            </tr>
+            <tr>
+              <td><span class="medal g2">2</span></td>
+              <td>林砚秋</td>
+              <td>华南 B 区</td>
+              <td class="num">176</td>
+              <td>9.48</td>
+              <td class="num">1,668<div class="score-bar"><i style="width:95%"></i></div></td>
+            </tr>
+            <tr>
+              <td><span class="medal g3">3</span></td>
+              <td>顾南舟</td>
+              <td>华北 A 区</td>
+              <td class="num">169</td>
+              <td>9.51</td>
+              <td class="num">1,634<div class="score-bar"><i style="width:93%"></i></div></td>
+            </tr>
+            <tr>
+              <td><span class="medal">4</span></td>
+              <td>苏亦白</td>
+              <td>西南 B 区</td>
+              <td class="num">158</td>
+              <td>9.40</td>
+              <td class="num">1,547<div class="score-bar"><i style="width:88%"></i></div></td>
+            </tr>
+            <tr>
+              <td><span class="medal">5</span></td>
+              <td>陆承安</td>
+              <td>华东 C 区</td>
+              <td class="num">151</td>
+              <td>9.36</td>
+              <td class="num">1,498<div class="score-bar"><i style="width:85%"></i></div></td>
+            </tr>
+            <tr>
+              <td><span class="medal">6</span></td>
+              <td>温言舟</td>
+              <td>东北 B 区</td>
+              <td class="num">148</td>
+              <td>9.29</td>
+              <td class="num">1,462<div class="score-bar"><i style="width:83%"></i></div></td>
+            </tr>
+            <tr>
+              <td><span class="medal">7</span></td>
+              <td>何知微</td>
+              <td>华南 A 区</td>
+              <td class="num">140</td>
+              <td>9.33</td>
+              <td class="num">1,415<div class="score-bar"><i style="width:80%"></i></div></td>
+            </tr>
+            <tr>
+              <td><span class="medal">8</span></td>
+              <td>江子期</td>
+              <td>华中 B 区</td>
+              <td class="num">137</td>
+              <td>9.21</td>
+              <td class="num">1,384<div class="score-bar"><i style="width:78%"></i></div></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="engage" style="margin-top:1.5rem">
+        <button class="act" id="copyLink">🔗 复制本页链接</button>
+        <button class="act" id="shareBtn">📣 分享赛事</button>
+        <button class="act" id="reportBtn">🚩 反馈问题</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faqTitle">止寸挑战常见问题</h2>
+        <p>关于报名、评分、设备与申诉的高频问题整理如下。如仍有疑问，可通过页脚邮箱联系赛事服务台。</p>
+      </div>
+
+      <details class="faq-item" open>
+        <summary>新手可以参加每日大赛止寸挑战吗？</summary>
+        <div class="faq-body">
+          <p>可以。每日大赛止寸挑战设有 C 区入门局，全程配备引导员，不设淘汰。建议首次参赛的选手先完成两场入门局，熟悉止寸挑战规则与计时节奏，再考虑报名 B 区积分赛。</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>止寸挑战的评分是怎么算出来的？</summary>
+        <div class="faq-body">
+          <p>总分由稳定性、精准度、节奏控制三个维度构成，单项满分 10 分，按权重折算为 10 分制总分。评委在评分后 30 分钟内公布明细，选手可对照录像逐项核对。</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>比赛中设备中断会直接影响成绩吗？</summary>
+        <div class="faq-body">
+          <p>不会直接判定为弃权。选手需在赛后 2 小时内提交补录申请，技术组会核对操作日志与录像时长。确认属于设备原因后，该轮可安排补录，补录成绩与原轮次取较高值。</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>加时赛的名次算不算赛季积分？</summary>
+        <div class="faq-body">
+          <p>加时赛主要用于判定正赛同分名次，本身不计入赛季积分，但会同步记录排名奖励。年度席位争夺中的加时轮次同样遵循这一规则，结果在赛事公告栏公示。</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>如何申请成绩复核？</summary>
+        <div class="faq-body">
+          <p>成绩公布后 24 小时内，在选手后台提交复核申请并说明具体异议项。每次申诉对应一次独立复核，复核结论为最终结果，公示时间为 48 小时。</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- ============ NEWS ============ -->
+  <section id="news" class="alt-bg" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="newsTitle">止寸挑战赛事资讯</h2>
+        <p>来自每日大赛止寸挑战组委会的赛程调整、规则说明与选手动态，帮助你在报名前掌握最新信息。</p>
+      </div>
+
+      <div class="grid g3">
+        <article class="card">
+          <span class="tag">赛程公告</span>
+          <h3>第 26 赛季冲刺周赛程发布</h3>
+          <p>12 月 3 日至 12 月 9 日的止寸挑战赛程已确定，A 区两场正赛、B 区三场正赛、C 区入门局一场，另有加时对决两场。选手可在报名页查看完整时段。</p>
+        </article>
+        <article class="card">
+          <span class="tag orange">规则说明</span>
+          <h3>止寸偏差判定口径再明确</h3>
+          <p>组委会重申，止寸动作须在目标节点前完成并保持 3 秒稳定。提前与过冲的扣分口径保持不变，录像遮挡面积超过三成的轮次将被判定为无法复核。</p>
+        </article>
+        <article class="card">
+          <span class="tag green">选手动态</span>
+          <h3>沈知远连续 180 场有效出场</h3>
+          <p>华东 A 区选手沈知远完成第 180 场有效出场，场均得分维持在 9.6 以上。他在赛后复盘中提到，稳定的呼吸节奏比临场的极限表现更重要。</p>
+        </article>
+        <article class="card">
+          <span class="tag">数据观察</span>
+          <h3>中段失守仍是主要失分点</h3>
+          <p>统计显示，止寸挑战失分最集中的时段在每轮的第 45 至 60 秒。组委会建议选手在训练中单独强化这段时间的换气与节奏控制。</p>
+        </article>
+        <article class="card">
+          <span class="tag orange">社区活动</span>
+          <h3>每周优秀复盘评选启动</h3>
+          <p>社区每周评选三篇止寸挑战优秀复盘，入选者获得额外积分奖励与评委点评。复盘内容需包含失误原因、调整方式与下阶段训练计划。</p>
+        </article>
+        <article class="card">
+          <span class="tag green">赛事服务</span>
+          <h3>技术组新增录像复核通道</h3>
+          <p>技术组新增独立的录像复核通道，选手提交申请后可查看复核进度。通道开通后，复核平均处理时长由 36 小时缩短至 12 小时。</p>
+        </article>
+      </div>
+
+      <div class="engage" style="margin-top:1.6rem">
+        <button class="act like" data-like="news" aria-pressed="false">👍 本栏目赞 <span class="like-count">213</span></button>
+        <button class="act save" aria-pressed="false">☆ 收藏资讯</button>
+        <button class="act" id="commentBtn">💬 展开点评</button>
+      </div>
+      <p class="empty-note" id="commentBox">点评区：本期止寸挑战资讯已由赛事服务台同步校对。欢迎选手在赛后复盘区补充个人体会，优秀内容将进入下周的社区精选。</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>每日大赛止寸挑战</h4>
+        <p>每日大赛止寸挑战以稳定、透明、可复核为原则，为每一位选手提供公平的日赛环境。止寸挑战规则每年更新一次，核心条款保持延续，赛程与积分榜每日公开。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">赛事概况</a></li>
+          <li><a href="#rules">止寸挑战规则</a></li>
+          <li><a href="#events">每日赛程</a></li>
+          <li><a href="#ranking">赛季积分榜</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>赛事服务</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">赛事资讯</a></li>
+          <li><a href="#top">返回顶部</a></li>
+          <li>服务邮箱：hello@zhicun-daily.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 每日大赛止寸挑战组委会 · 全部赛事成绩以公告栏公示为准</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+    });
+    mainNav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        if(window.innerWidth <= 768){
+          mainNav.classList.remove('open');
+          navToggle.setAttribute('aria-expanded','false');
+          navToggle.textContent = '☰ 菜单';
+        }
+        mainNav.querySelectorAll('a').forEach(function(x){ x.removeAttribute('aria-current'); });
+        a.setAttribute('aria-current','true');
+      });
+    });
+  }
+
+  /* ---------- 顶部搜索：真实过滤 ---------- */
+  var searchForm = document.getElementById('searchForm');
+  var siteSearch = document.getElementById('siteSearch');
+  if(searchForm && siteSearch){
+    searchForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var kw = siteSearch.value.trim();
+      if(!kw){
+        toast('请输入赛事或资讯关键词');
+        return;
+      }
+      var targets = document.querySelectorAll('main h3, main h2');
+      var hit = null;
+      targets.forEach(function(t){
+        if(!hit && t.textContent.indexOf(kw) > -1){ hit = t; }
+      });
+      if(hit){
+        hit.scrollIntoView({behavior:'smooth', block:'center'});
+        toast('已定位到包含“' + kw + '”的内容');
+      } else {
+        var ev = document.getElementById('eventSearch');
+        if(ev){ ev.value = kw; applyFilter(); }
+        toast('未找到精确匹配，已在赛事列表中筛选“' + kw + '”');
+        var events = document.getElementById('events');
+        if(events) events.scrollIntoView({behavior:'smooth'});
+      }
+    });
+  }
+
+  /* ---------- 赛事卡片筛选 ---------- */
+  var grid = document.getElementById('eventGrid');
+  var cards = grid ? Array.prototype.slice.call(grid.querySelectorAll('.card')) : [];
+  var eventSearch = document.getElementById('eventSearch');
+  var resultNote = document.getElementById('resultNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = eventSearch ? eventSearch.value.trim().toLowerCase() : '';
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === 'all' || card.dataset.cat === currentCat;
+      var text = card.textContent.toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(resultNote) resultNote.textContent = '共 ' + visible + ' 场赛事';
+    if(emptyNote) emptyNote.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  if(eventSearch){
+    eventSearch.addEventListener('input', applyFilter);
+  }
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('.like-count');
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      var base = parseInt(span ? span.textContent : '0', 10) || 0;
+      if(on){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('on');
+        if(span) span.textContent = base - 1;
+        toast('已取消点赞');
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('on');
+        if(span) span.textContent = base + 1;
+        toast('点赞成功，感谢支持止寸挑战');
+      }
+    });
+  });
+
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      toast(on ? '已取消收藏' : '已收藏，可在赛后快速回到详情');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  var copyLink = document.getElementById('copyLink');
+  if(copyLink){
+    copyLink.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          toast('页面链接已复制到剪贴板');
+        }).catch(function(){
+          toast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); toast('页面链接已复制到剪贴板'); }
+        catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  }
+
+  /* ---------- 分享提示 ---------- */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      var data = {
+        title: document.title,
+        text: '每日大赛止寸挑战 · 止寸挑战规则与赛事资讯',
+        url: window.location.href
+      };
+      if(navigator.share){
+        navigator.share(data).catch(function(){});
+      } else {
+        toast('分享提示：复制本页链接发送给队友即可');
+      }
+    });
+  }
+
+  /* ---------- 反馈问题 ---------- */
+  var reportBtn = document.getElementById('reportBtn');
+  if(reportBtn){
+    reportBtn.addEventListener('click', function(){
+      var on = reportBtn.getAttribute('aria-pressed') === 'true';
+      reportBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      toast(on ? '已撤回反馈' : '反馈已受理，技术组将在 24 小时内回复');
+    });
+  }
+
+  /* ---------- 点评展开 ---------- */
+  var commentBtn = document.getElementById('commentBtn');
+  var commentBox = document.getElementById('commentBox');
+  if(commentBtn && commentBox){
+    commentBtn.addEventListener('click', function(){
+      var shown = commentBox.classList.toggle('show');
+      commentBtn.textContent = shown ? '💬 收起点评' : '💬 展开点评';
+    });
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  if(toTop){
+    window.addEventListener('scroll', function(){
+      toTop.classList.toggle('show', window.scrollY > 420);
+    }, {passive:true});
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+})();
+</script>
+</body>
+</html>
