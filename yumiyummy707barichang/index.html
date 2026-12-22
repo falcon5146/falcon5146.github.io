@@ -1,0 +1,782 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>玉米yummy707_创作者频道与影像笔记_玉米yummy707品牌主页</title>
+<meta name="description" content="玉米yummy707品牌官方主页，呈现影像创作、生活拍摄笔记与栏目更新，了解玉米yummy707的风格理念、合作方式与常见问答。">
+<link rel="canonical" href="https://www.yummy707.example/">
+<meta name="theme-color" content="#2f4f6b">
+<meta property="og:title" content="玉米yummy707_创作者频道与影像笔记">
+<meta property="og:description" content="玉米yummy707品牌官方主页，影像创作、生活拍摄笔记与栏目更新一览。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "玉米yummy707",
+  "alternateName": "yummy707",
+  "url": "https://www.yummy707.example/",
+  "logo": "https://www.yummy707.example/logo.png",
+  "slogan": "把日常拍成值得重温的画面",
+  "description": "玉米yummy707 是一个以影像创作与生活记录为核心的品牌，提供拍摄企划、内容栏目与创作者交流服务。",
+  "foundingDate": "2021-06-12",
+  "sameAs": [
+    "https://www.yummy707.example/news",
+    "https://www.yummy707.example/contact"
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#2f4f6b;
+  --brand-2:#3f7d8a;
+  --brand-soft:#e8f1f4;
+  --accent:#e2a33c;
+  --accent-soft:#fdf1dc;
+  --ink:#1d2a33;
+  --ink-2:#44555f;
+  --muted:#7b8a93;
+  --bg:#f6f9fa;
+  --card:#ffffff;
+  --line:#dbe5e9;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(29,42,51,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand-2);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;background:#fff;padding:.6rem 1rem;z-index:99;border-radius:8px}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,249,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;color:var(--brand);letter-spacing:.02em}
+.logo .dot{width:1.75rem;height:1.75rem;border-radius:50%;background:linear-gradient(140deg,var(--accent),#f0c46a);display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:900}
+nav.main ul{list-style:none;display:flex;gap:1.2rem;margin:0;padding:0}
+nav.main a{font-size:.95rem;color:var(--ink-2);padding:.35rem 0;display:inline-block;border-bottom:2px solid transparent}
+nav.main a:hover{border-bottom-color:var(--brand-2);text-decoration:none;color:var(--brand)}
+nav.main a.active{color:var(--brand);border-bottom-color:var(--brand)}
+.nav-tools{display:flex;align-items:center;gap:.6rem}
+.searchbox{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.25rem .35rem .25rem .8rem}
+.searchbox input{border:none;outline:none;font-size:.9rem;width:9.5rem;background:transparent;color:var(--ink)}
+.searchbox button{border:none;background:var(--brand);color:#fff;border-radius:999px;padding:.3rem .8rem;font-size:.85rem;cursor:pointer}
+.searchbox button:hover{background:var(--brand-2)}
+.burger{display:none;background:#fff;border:1px solid var(--line);border-radius:10px;width:2.6rem;height:2.6rem;cursor:pointer;color:var(--brand);font-size:1.2rem;line-height:1}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#e8f1f4 0%,#f6f9fa 55%,#fdf1dc 100%);padding:3.5rem 0 3rem}
+.hero::after{content:"";position:absolute;right:-6vw;top:-8vh;width:38vw;height:38vw;border-radius:50%;background:radial-gradient(circle at 30% 30%,rgba(63,125,138,.28),rgba(226,163,60,.10) 70%,transparent);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;position:relative;z-index:1}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:.14em;color:var(--brand-2);font-weight:700;text-transform:uppercase}
+.eyebrow::before{content:"";width:1.6rem;height:2px;background:var(--accent)}
+h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.25;margin:.7rem 0 1rem;color:var(--brand);letter-spacing:-.01em}
+h1 span{color:var(--accent)}
+.hero p.lead{color:var(--ink-2);font-size:1.05rem;max-width:34rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;padding:.75rem 1.4rem;font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s}
+.btn.primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,79,107,.25)}
+.btn.primary:hover{background:var(--brand-2);transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn.ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--brand-2);transform:translateY(-2px);text-decoration:none}
+.hero-figure{position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow);transform:rotate(-1.2deg)}
+.hero-figure figcaption{position:absolute;left:1rem;bottom:1rem;background:rgba(29,42,51,.72);color:#fff;font-size:.8rem;padding:.35rem .8rem;border-radius:999px}
+.hero-stats{display:flex;gap:1.8rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div{font-size:.85rem;color:var(--muted)}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+
+/* sections */
+section{padding:3.5rem 0}
+.section-head{max-width:52rem;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.45rem,2.6vw,2rem);margin:.2rem 0 .6rem;color:var(--brand);line-height:1.3}
+.section-head p{color:var(--ink-2);margin:0}
+h3{font-size:1.12rem;margin:0 0 .5rem;color:var(--ink)}
+
+.knowledge{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.k-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.k-card{background:linear-gradient(180deg,#fbfdfd,#f2f7f8);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:transform .25s,box-shadow .25s}
+.k-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.k-card .num{font-family:Georgia,serif;font-size:1.6rem;color:var(--accent);font-weight:700}
+.k-card p{font-size:.93rem;color:var(--ink-2);margin:.4rem 0 0}
+
+/* filter / columns */
+.tags{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.tag{border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:.4rem 1rem;font-size:.88rem;cursor:pointer;transition:all .2s}
+.tag:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag.selected{background:var(--brand);color:#fff;border-color:var(--brand)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;position:relative}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:#dfe9ec}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .body{padding:1.1rem 1.2rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card .meta{font-size:.78rem;color:var(--muted);letter-spacing:.06em}
+.card p{font-size:.92rem;color:var(--ink-2);margin:0}
+.card .actions{display:flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:.28rem .8rem;font-size:.82rem;cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;transition:all .18s}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.liked{background:var(--accent-soft);border-color:var(--accent);color:#8a5e10}
+.chip.saved{background:var(--brand-soft);border-color:var(--brand-2);color:var(--brand)}
+.empty{grid-column:1/-1;text-align:center;padding:2.5rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted)}
+
+/* spotlight */
+.spotlight{background:linear-gradient(150deg,#2f4f6b,#3f7d8a);color:#eaf3f6}
+.spotlight .section-head h2{color:#fff}
+.spotlight .section-head p{color:#cfe2e8}
+.spot-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.spot-list{list-style:none;padding:0;margin:0;display:grid;gap:1rem}
+.spot-list li{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:1rem 1.2rem;display:flex;gap:1rem;align-items:flex-start;transition:background .25s}
+.spot-list li:hover{background:rgba(255,255,255,.16)}
+.spot-list b{color:#f4c877;font-family:Georgia,serif;font-size:1.1rem}
+.spot-list span{font-size:.93rem;color:#dbe9ee}
+.spot-figure{border-radius:22px;overflow:hidden;box-shadow:0 20px 44px rgba(0,0,0,.28)}
+
+/* news */
+.news{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.news-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.news-item{display:flex;gap:1rem;padding:1.1rem;border:1px solid var(--line);border-radius:var(--radius);background:#fbfdfd;transition:border-color .2s,transform .2s}
+.news-item:hover{border-color:var(--brand-2);transform:translateY(-3px)}
+.news-item time{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.05em;white-space:nowrap}
+.news-item p{font-size:.9rem;color:var(--ink-2);margin:.35rem 0 0}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;max-width:56rem}
+details.faq{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;transition:border-color .2s}
+details.faq[open]{border-color:var(--brand-2);background:#fbfeff}
+details.faq summary{cursor:pointer;font-weight:700;padding:.85rem 0;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;color:var(--ink)}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"＋";color:var(--brand-2);font-weight:700;transition:transform .25s}
+details.faq[open] summary::after{content:"－"}
+details.faq p{margin:0 0 .9rem;color:var(--ink-2);font-size:.93rem}
+
+/* contact */
+.contact{background:linear-gradient(180deg,#f4f9fa,#eef4f6)}
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow)}
+.panel p{color:var(--ink-2);font-size:.95rem}
+.panel ul{padding-left:1.1rem;color:var(--ink-2);font-size:.93rem}
+.form-row{display:grid;gap:.6rem;margin-top:1rem}
+.form-row input,.form-row textarea{border:1px solid var(--line);border-radius:10px;padding:.65rem .8rem;font:inherit;font-size:.93rem;background:#fbfdfd;color:var(--ink)}
+.form-row textarea{min-height:5.5rem;resize:vertical}
+.form-msg{font-size:.9rem;color:var(--brand-2);min-height:1.4rem;font-weight:600}
+
+/* footer */
+footer.site{background:#20323f;color:#b9cdd6;padding:2.6rem 0 1.6rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+footer.site p,footer.site li{font-size:.87rem;color:#a8bfca}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+footer.site a{color:#cfe2e8}
+footer.site a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8fa8b4}
+
+/* misc */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);background:#20323f;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.top{position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 20px rgba(47,79,107,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60}
+.top.show{opacity:1;pointer-events:auto}
+.top:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .k-grid,.cards{grid-template-columns:repeat(2,1fr)}
+  .spot-grid{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .searchbox input{width:7.5rem}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;padding:.6rem 0}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:0}
+  nav.main a{display:block;padding:.75rem 4vw;border-bottom:none;border-left:3px solid transparent}
+  nav.main a:hover{background:var(--brand-soft);border-left-color:var(--brand)}
+  .nav-bar{padding:.7rem 0}
+  .searchbox input{width:6.2rem;font-size:.85rem}
+  section{padding:2.4rem 0}
+  .hero{padding:2.4rem 0}
+  .k-grid,.cards,.news-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .searchbox{display:none}
+  .hero-cta .btn{width:100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="dot">玉</span>玉米yummy707</a>
+    <nav class="main" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于品牌</a></li>
+        <li><a href="#pillars">创作理念</a></li>
+        <li><a href="#columns">栏目内容</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="searchbox">
+        <label class="skip" for="siteSearch">搜索栏目关键词</label>
+        <input id="siteSearch" type="search" placeholder="搜索栏目 / 内容" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <button class="burger" type="button" id="burger" aria-label="展开或收起导航菜单" aria-expanded="false" aria-controls="primaryNav">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Since 2021 · 影像生活记录</span>
+        <h1>玉米yummy707：把日常拍成<span>值得重温</span>的画面</h1>
+        <p class="lead">玉米yummy707 是一个专注影像创作与生活记录的品牌。我们相信好画面不来自昂贵的设备，而来自对光、对细节、对生活节奏的耐心。从街角早餐铺的蒸汽，到工作室里的一次试拍，玉米yummy707 记录的都是能被反复观看的真实瞬间。</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="#columns">查看栏目内容</a>
+          <a class="btn ghost" href="#contact">预约合作</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>320+</strong>期影像笔记</div>
+          <div><strong>48</strong>个长期栏目</div>
+          <div><strong>12.6万</strong>位订阅读者</div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=900&q=70" alt="玉米yummy707 团队在自然光下拍摄生活影像的场景" width="900" height="600" loading="eager">
+        <figcaption>玉米yummy707 · 自然光拍摄现场</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="knowledge" id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">关于玉米yummy707</span>
+        <h2>一个把拍摄当日常功课的影像品牌</h2>
+        <p>玉米yummy707 起步于一次街头摄影接龙，如今已发展成包含企划、拍摄、后期与内容发布的完整创作体系。我们不做一次性爆款，而是用稳定的栏目节奏，把一手的观察与经验持续输出给读者与合作方。</p>
+      </div>
+      <div class="k-grid">
+        <article class="k-card">
+          <span class="num">01</span>
+          <h3>稳定的创作节奏</h3>
+          <p>玉米yummy707 坚持每周固定更新，每月一次主题企划。节奏感是内容可信度的基础，也是订阅读者愿意长期停留的原因。</p>
+        </article>
+        <article class="k-card">
+          <span class="num">02</span>
+          <h3>克制的色彩语言</h3>
+          <p>我们偏爱低饱和、带一点暖调的成片风格，让画面耐看而不刺眼。色彩手册在玉米yummy707 的每条内容中稳定复用。</p>
+        </article>
+        <article class="k-card">
+          <span class="num">03</span>
+          <h3>真诚的叙事结构</h3>
+          <p>每条内容先讲清一件事：在哪里、看到什么、为什么值得记录。玉米yummy707 的叙事始终围绕具体的人和具体的场景展开。</p>
+        </article>
+        <article class="k-card">
+          <span class="num">04</span>
+          <h3>开放的交流方式</h3>
+          <p>拍摄笔记后面的思考过程会被公开，读者可以提问、补充、纠错。玉米yummy707 把评论区当作第二创作现场。</p>
+        </article>
+        <article class="k-card">
+          <span class="num">05</span>
+          <h3>轻量化的装备方案</h3>
+          <p>我们更愿意展示如何用一机一镜完成拍摄，让玉米yummy707 的经验对普通爱好者也可复用，而不是成为设备展示。</p>
+        </article>
+        <article class="k-card">
+          <span class="num">06</span>
+          <h3>可追溯的素材管理</h3>
+          <p>每条内容都保留原始素材与拍摄参数记录，便于后续复盘与二次使用，这也是玉米yummy707 保持高质量输出的底盘。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="pillars">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">创作理念</span>
+        <h2>玉米yummy707 的四条内容准绳</h2>
+        <p>内容能否被记住，取决于拍摄前想清楚了多少。玉米yummy707 在每次开机前都会对照这四条准绳，确保画面与文字指向同一件事。</p>
+      </div>
+      <div class="spot-grid" style="--x:0">
+        <figure class="spot-figure" style="border-radius:22px;overflow:hidden;box-shadow:var(--shadow)">
+          <img src="https://images.unsplash.com/photo-1452780212940-6f5c0d14d848?auto=format&fit=crop&w=900&q=70" alt="玉米yummy707 的拍摄笔记与镜头参数记录桌面" width="900" height="620" loading="lazy">
+        </figure>
+        <ul class="spot-list">
+          <li><b>光</b><span><strong>先找光，再找人。</strong>玉米yummy707 的现场流程总是从观察光线方向开始，侧逆光下的层次感远比均匀照明更耐看。</span></li>
+          <li><b>景</b><span><strong>给环境留位置。</strong>人物不是贴在背景上，而是被环境包围。每张照片都保留足以交代地点的信息量。</span></li>
+          <li><b>时</b><span><strong>留一点等待。</strong>不打搅正在发生的事，让动作自然完成。玉米yummy707 相信最好的那一帧往往出现在准备之后。</span></li>
+          <li><b>叙</b><span><strong>让照片自己说话。</strong>文字只补充画面看不到的部分，不抢戏、不解释，保持克制的留白。</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="columns">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">栏目内容</span>
+        <h2>玉米yummy707 常驻栏目一览</h2>
+        <p>点击标签筛选你关心的方向，也可以使用右上角搜索。按下喜欢或收藏，状态会自动保存到本次浏览中。</p>
+      </div>
+      <div class="tags" id="tagBar" role="tablist" aria-label="栏目分类筛选">
+        <button class="tag selected" type="button" data-tag="all" role="tab" aria-selected="true">全部</button>
+        <button class="tag" type="button" data-tag="city" role="tab" aria-selected="false">城市漫步</button>
+        <button class="tag" type="button" data-tag="food" role="tab" aria-selected="false">市井食味</button>
+        <button class="tag" type="button" data-tag="studio" role="tab" aria-selected="false">影棚手记</button>
+        <button class="tag" type="button" data-tag="life" role="tab" aria-selected="false">生活方式</button>
+      </div>
+      <div class="cards" id="cardList">
+        <article class="card" data-tag="city" data-key="城市漫步 老巷 清晨 玉米yummy707">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1518684079-3c830dcef090?auto=format&fit=crop&w=800&q=70" alt="玉米yummy707 拍摄的清晨老巷光影与行人" width="800" height="500" loading="lazy"></div>
+          <div class="body">
+            <span class="meta">城市漫步 · 第 41 期</span>
+            <h3>老巷清晨：一条街半小时的光线变化</h3>
+            <p>玉米yummy707 在六点半抵达巷口，记录从侧光到顶光的过渡。墙面纹理在低角度阳光下被完全唤醒，行人影子成为天然的构图线索。</p>
+            <div class="actions">
+              <button class="chip like" type="button">♡ 喜欢 <span class="n">128</span></button>
+              <button class="chip save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="food" data-key="市井食味 早餐铺 蒸汽 玉米yummy707">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="玉米yummy707 记录的早餐铺热气与摊主动作" width="800" height="500" loading="lazy"></div>
+          <div class="body">
+            <span class="meta">市井食味 · 第 27 期</span>
+            <h3>早餐铺的蒸汽，是最便宜的柔光箱</h3>
+            <p>在玉米yummy707 的镜头里，蒸笼揭开的一瞬间让光线变得柔软，摊主的手部动作与上升的雾气共同构成画面的呼吸感。</p>
+            <div class="actions">
+              <button class="chip like" type="button">♡ 喜欢 <span class="n">214</span></button>
+              <button class="chip save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="studio" data-key="影棚手记 柔光 布光 玉米yummy707">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1471341971476-ae15ff5dd4ea?auto=format&fit=crop&w=800&q=70" alt="玉米yummy707 影棚内的柔光箱布光与试拍" width="800" height="500" loading="lazy"></div>
+          <div class="body">
+            <span class="meta">影棚手记 · 第 18 期</span>
+            <h3>一盏柔光，如何改变整张脸的表情</h3>
+            <p>玉米yummy707 拆解了主光位置从 45 度到 15 度的变化，并用同一模特演示阴影过渡，让布光经验变得可描述、可复制。</p>
+            <div class="actions">
+              <button class="chip like" type="button">♡ 喜欢 <span class="n">176</span></button>
+              <button class="chip save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="life" data-key="生活方式 阳台 植物 玉米yummy707">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1493666438817-866a91353ca9?auto=format&fit=crop&w=800&q=70" alt="玉米yummy707 拍摄的阳台植物与午后阳光" width="800" height="500" loading="lazy"></div>
+          <div class="body">
+            <span class="meta">生活方式 · 第 35 期</span>
+            <h3>阳台上的两平米：植物与午后的光</h3>
+            <p>玉米yummy707 用三年时间记录同一个阳台的四季变化。植物叶片的透光细节与墙面投影，让最日常的角落也有了层次。</p>
+            <div class="actions">
+              <button class="chip like" type="button">♡ 喜欢 <span class="n">98</span></button>
+              <button class="chip save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="city" data-key="城市漫步 雨夜 霓虹 玉米yummy707">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="玉米yummy707 拍摄的雨夜街道反光与霓虹" width="800" height="500" loading="lazy"></div>
+          <div class="body">
+            <span class="meta">城市漫步 · 第 44 期</span>
+            <h3>雨夜街拍：让地面倒影替你构图</h3>
+            <p>积水是最宽容的镜子。玉米yummy707 在雨天降低机位，用霓虹倒影撑起画面上半部分，行人剪影自然成为视觉落点。</p>
+            <div class="actions">
+              <button class="chip like" type="button">♡ 喜欢 <span class="n">263</span></button>
+              <button class="chip save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="food" data-key="市井食味 夜市 烟火 玉米yummy707">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=70" alt="玉米yummy707 记录的夜市摊位灯光与忙碌摊主" width="800" height="500" loading="lazy"></div>
+          <div class="body">
+            <span class="meta">市井食味 · 第 30 期</span>
+            <h3>夜市灯火：高感光度下的克制选择</h3>
+            <p>夜市光线杂乱，玉米yummy707 的做法是放弃面面俱到，只保留摊位主光，让背景自然沉入暗部，画面更干净。</p>
+            <div class="actions">
+              <button class="chip like" type="button">♡ 喜欢 <span class="n">145</span></button>
+              <button class="chip save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="studio" data-key="影棚手记 背景纸 人像 玉米yummy707">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=70" alt="玉米yummy707 影棚人像试拍与背景纸选择" width="800" height="500" loading="lazy"></div>
+          <div class="body">
+            <span class="meta">影棚手记 · 第 21 期</span>
+            <h3>背景纸不是配角：颜色如何统一情绪</h3>
+            <p>玉米yummy707 用同一套灯光测试了六种背景纸，说明冷灰与暖灰在肤色还原上的差异，并给出实际选色建议。</p>
+            <div class="actions">
+              <button class="chip like" type="button">♡ 喜欢 <span class="n">132</span></button>
+              <button class="chip save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="life" data-key="生活方式 通勤 日常 玉米yummy707">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="玉米yummy707 拍摄的通勤途中的窗边光线" width="800" height="500" loading="lazy"></div>
+          <div class="body">
+            <span class="meta">生活方式 · 第 39 期</span>
+            <h3>通勤路上的十五分钟，也能拍出故事</h3>
+            <p>车窗、站台、扶手与匆忙的脚步，构成了玉米yummy707 最常拍摄的移动场景。关键在于预判，而不是追赶。</p>
+            <div class="actions">
+              <button class="chip like" type="button">♡ 喜欢 <span class="n">87</span></button>
+              <button class="chip save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="city" data-key="城市漫步 天台 日落 玉米yummy707">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=800&q=70" alt="玉米yummy707 拍摄的天台日落与城市天际线" width="800" height="500" loading="lazy"></div>
+          <div class="body">
+            <span class="meta">城市漫步 · 第 47 期</span>
+            <h3>天台十分钟：日落前的最优拍摄窗口</h3>
+            <p>玉米yummy707 建议在日落前 20 分钟到达机位，先拍轮廓光再拍剪影，让天空的渐变层与建筑线条共同完成构图。</p>
+            <div class="actions">
+              <button class="chip like" type="button">♡ 喜欢 <span class="n">201</span></button>
+              <button class="chip save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="spotlight" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">动态资讯</span>
+        <h2>玉米yummy707 近期动态与企划预告</h2>
+        <p>从栏目更新到线下活动，这里汇集玉米yummy707 的最新进展，也欢迎你提前关注接下来的拍摄计划。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <time datetime="2026-11-26">2026.11.26</time>
+          <div>
+            <h3>冬季低角度光线专题上线</h3>
+            <p>玉米yummy707 将在十二月推出「冬日斜光」系列，共六期，重点讲解冬季太阳高度角偏低时的测光与白平衡处理。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-18">2026.11.18</time>
+          <div>
+            <h3>城市漫步栏目完成第四十期回访</h3>
+            <p>相隔一年重回同一条街道，玉米yummy707 用同一组机位对比街景变化，形成这组最有说服力的时间记录。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-09">2026.11.09</time>
+          <div>
+            <h3>开放十个读者共创拍摄名额</h3>
+            <p>玉米yummy707 计划在年末举办一次小规模共创，面向长期读者开放现场跟拍机会，报名结果将在本月内公布。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-30">2026.10.30</time>
+          <div>
+            <h3>影棚手记加入现场录音版</h3>
+            <p>从第二十二期开始，玉米yummy707 的影棚手记将配套发布现场录音，保留布光讨论中的真实决策过程。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-21">2026.10.21</time>
+          <div>
+            <h3>与本地书店达成长期影像合作</h3>
+            <p>玉米yummy707 将为书店的阅读场景提供一批纪实影像，双方计划以季度为周期更新拍摄主题。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-12">2026.10.12</time>
+          <div>
+            <h3>设备轻量化方案更新至第三版</h3>
+            <p>玉米yummy707 整理了新的随身器材清单，把重量控制在一公斤以内，并说明每件器材在真实拍摄中的使用频率。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="news" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于玉米yummy707 的常见问题</h2>
+        <p>以下问题来自读者留言与合作咨询中被问及最多的部分，点击即可展开查看详细回答。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>玉米yummy707 的内容更新频率是怎样的？</summary>
+          <p>玉米yummy707 保持每周至少一条影像笔记的更新节奏，每月额外推出一次主题企划。影棚手记与城市漫步交替发布，确保不同兴趣的读者都能找到稳定栏目。</p>
+        </details>
+        <details class="faq">
+          <summary>普通爱好者能复现玉米yummy707 的拍摄效果吗？</summary>
+          <p>可以。玉米yummy707 的大多数现场内容都使用一机一镜完成，重点在光线判断与时机选择，而非设备本身。栏目中会同步公开参数与站位信息，方便读者对照实践。</p>
+        </details>
+        <details class="faq">
+          <summary>如何与玉米yummy707 开展拍摄合作？</summary>
+          <p>如果有商业拍摄、内容共创或场地合作需求，可以通过页面底部的联系表单提交需求摘要。玉米yummy707 会在三个工作日内回复可行性评估与排期建议。</p>
+        </details>
+        <details class="faq">
+          <summary>玉米yummy707 接受读者投稿或主题提议吗？</summary>
+          <p>接受。玉米yummy707 每季度会挑选一批读者提议作为特别栏目制作，投稿时请附上地点说明与拍摄设想，越具体越容易被采纳。</p>
+        </details>
+        <details class="faq">
+          <summary>栏目内容的素材版权如何约定？</summary>
+          <p>玉米yummy707 自主原创的影像与文字归品牌所有；使用读者投稿素材时会提前确认授权范围，并在发布时署名说明，任何时候都不超出约定用途。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">联系合作</span>
+        <h2>和玉米yummy707 一起完成一次拍摄</h2>
+        <p>无论是一次线下跟拍、一个长期栏目共创，还是一个具体场景的记录需求，都可以先聊清楚再决定。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="panel">
+          <h3>合作方式</h3>
+          <ul>
+            <li>现场拍摄：城市漫步、市井食味类纪实拍摄。</li>
+            <li>影棚项目：人像、产品与场景布光的定制拍摄。</li>
+            <li>内容共创：联合栏目、主题企划与长期影像记录。</li>
+            <li>经验分享：线下工作坊与拍摄流程讲解。</li>
+          </ul>
+          <p>工作日 10:00–18:00 为集中回复时段，节假日顺延。提交需求后请留意邮箱，玉米yummy707 会附上初步排期思路。</p>
+        </div>
+        <div class="panel">
+          <h3>留言咨询</h3>
+          <form class="form-row" id="contactForm" novalidate>
+            <label class="skip" for="cname">称呼</label>
+            <input id="cname" name="name" type="text" placeholder="您的称呼" required>
+            <label class="skip" for="cmail">邮箱</label>
+            <input id="cmail" name="email" type="email" placeholder="联系邮箱" required>
+            <label class="skip" for="cmsg">需求说明</label>
+            <textarea id="cmsg" name="message" placeholder="简单描述拍摄需求、时间与地点" required></textarea>
+            <button class="btn primary" type="submit">提交需求</button>
+            <div class="form-msg" id="formMsg" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>玉米yummy707</h4>
+        <p>玉米yummy707 是一个以影像创作与生活记录为核心的品牌，用稳定的栏目节奏呈现真实的画面与经验，期待与你一起看见更多日常。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#about">关于品牌</a></li>
+          <li><a href="#pillars">创作理念</a></li>
+          <li><a href="#columns">栏目内容</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>栏目方向</h4>
+        <ul>
+          <li><a href="#columns">城市漫步</a></li>
+          <li><a href="#columns">市井食味</a></li>
+          <li><a href="#columns">影棚手记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系玉米yummy707</h4>
+        <ul>
+          <li><a href="#contact">合作咨询</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#news">动态资讯</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 玉米yummy707 品牌官网</span>
+      <span>影像创作 · 生活记录 · 内容共创</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top" id="backTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},1900);
+  }
+
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('primaryNav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'✕':'☰';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent='☰';
+    }
+  });
+
+  /* 标签筛选 */
+  var tagBar=document.getElementById('tagBar');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardList .card'));
+  var currentTag='all';
+  function applyFilter(){
+    var key=(document.getElementById('siteSearch').value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tagOk=(currentTag==='all')||(card.dataset.tag===currentTag);
+      var keyOk=(!key)||(card.dataset.key.toLowerCase().indexOf(key)>-1)||card.querySelector('h3').textContent.toLowerCase().indexOf(key)>-1;
+      var ok=tagOk&&keyOk;
+      card.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    var old=document.querySelector('#cardList .empty');
+    if(shown===0){
+      if(!old){
+        var d=document.createElement('div');
+        d.className='empty';
+        d.textContent='没有找到符合条件的栏目，试试其他关键词或切换分类。';
+        document.getElementById('cardList').appendChild(d);
+      }
+    }else if(old){old.remove();}
+  }
+  tagBar.addEventListener('click',function(e){
+    var btn=e.target.closest('.tag');
+    if(!btn)return;
+    Array.prototype.forEach.call(tagBar.querySelectorAll('.tag'),function(b){
+      b.classList.remove('selected');
+      b.setAttribute('aria-selected','false');
+    });
+    btn.classList.add('selected');
+    btn.setAttribute('aria-selected','true');
+    currentTag=btn.dataset.tag;
+    applyFilter();
+  });
+
+  /* 搜索前端过滤 */
+  var searchInput=document.getElementById('siteSearch');
+  var searchBtn=document.getElementById('searchBtn');
+  function doSearch(){
+    applyFilter();
+    var key=(searchInput.value||'').trim();
+    if(key){toast('已按“'+key+'”筛选栏目');}
+  }
+  searchBtn.addEventListener('click',doSearch);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();doSearch();}
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞与收藏状态 */
+  document.getElementById('cardList').addEventListener('click',function(e){
+    var like=e.target.closest('.chip.like');
+    if(like){
+      var n=like.querySelector('.n');
+      var num=parseInt(n.textContent,10);
+      if(like.classList.toggle('liked')){
+        n.textContent=num+1;
+        like.firstChild.nodeValue='♥ 喜欢 ';
+        toast('已点赞，感谢你的回应');
+      }else{
+        n.textContent=num-1;
+        like.firstChild.nodeValue='♡ 喜欢 ';
+        toast('已取消点赞');
+      }
+      return;
+    }
+    var save=e.target.closest('.chip.save');
+    if(save){
+      var on=save.classList.toggle('saved');
+      save.textContent=on?'★ 已收藏':'☆ 收藏';
+      toast(on?'已加入本次浏览的收藏':'已取消收藏');
+    }
+  });
+
+  /* 留言表单校验 */
+  document.getElementById('contactForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('cname').value.trim();
+    var mail=document.getElementById('cmail').value.trim();
+    var msg=document.getElementById('cmsg').value.trim();
+    var out=document.getElementById('formMsg');
+    if(!name){out.textContent='请填写您的称呼。';return;}
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail)){out.textContent='请填写有效的联系邮箱。';return;}
+    if(!msg){out.textContent='请简单描述您的需求。';return;}
+    out.textContent='已收到，玉米yummy707 会在三个工作日内回复。';
+    this.reset();
+  });
+
+  /* 回到顶部 */
+  var topBtn=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    topBtn.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections=Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active',a.getAttribute('href')==='#'+en.target.id);
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){io.observe(s);});
+  }
+})();
+</script>
+</body>
+</html>
